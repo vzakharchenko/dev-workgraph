@@ -69,7 +69,7 @@
     "@biomejs/biome": "2.6.9",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
-    "knip": "^6.49.0",
+    "knip": "^6.50.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
