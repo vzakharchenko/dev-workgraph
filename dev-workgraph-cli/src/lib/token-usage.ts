@@ -8,14 +8,7 @@ import type { ProjectContext, ProjectTokenUsage, TokenTotals } from "./records.j
 
 /** Pipeline stages that invoke the LLM. */
 export type PipelineStep =
-  | "init"
-  | "summarize"
-  | "commit-group"
-  | "report"
-  | "prepare"
-  | "final"
-  | "deepen"
-  | "migrate";
+  "init" | "summarize" | "commit-group" | "report" | "prepare" | "final" | "deepen" | "migrate";
 
 function emptyTotals(): TokenTotals {
   return { promptTokens: 0, completionTokens: 0, totalTokens: 0, calls: 0 };
